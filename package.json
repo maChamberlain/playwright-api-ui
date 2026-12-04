@@ -1,0 +1,34 @@
+{
+  "name": "playwright-api-ui",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "test": "playwright test",
+    "test:ui": "playwright test --ui",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "report": "playwright show-report",
+    "typecheck": "tsc --noEmit",
+    "test:api": "playwright test --project=api",
+    "test:negative": "playwright test --grep @negative",
+    "test:negative:api": "playwright test --grep \"(?=.*@negative)(?=.*@api)\"",
+    "test:negative:ui": "playwright test --grep \"(?=.*@negative)(?=.*@ui)\"",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "test:e2e": "playwright test --project=chromium --project=firefox --project=webkit"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^22.20.7",
+    "@typescript/native": "npm:typescript@^7.0.2",
+    "eslint": "^10.16.0",
+    "eslint-plugin-playwright": "^2.12.2",
+    "typescript": "npm:@typescript/typescript6@^6.0.2",
+    "typescript-eslint": "^8.74.0"
+  },
+  "private": true
+}
